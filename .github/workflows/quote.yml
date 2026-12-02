@@ -1,0 +1,37 @@
+name: Update daily quote
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick a quote
+        run: |
+          quote=$(shuf -n 1 quotes.txt)
+          encoded=$(python3 -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1]))' "$quote")
+          echo "QUOTE_ENCODED=$encoded" >> "$GITHUB_ENV"
+
+      - name: Write quote into README
+        run: |
+          base="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=3000&center=true&vCenter=true&width=900&lines=${QUOTE_ENCODED}"
+          dark="${base}&color=39FF14"
+          light="${base}&color=1A7F37"
+          line="<p align=\"center\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"${dark}\"><source media=\"(prefers-color-scheme: light)\" srcset=\"${light}\"><img src=\"${dark}\" alt=\"Daily quote\"></picture></p>"
+          awk -v line="$line" '
+            /<!-- QUOTE:START -->/ { print; print line; skip = 1; next }
+            /<!-- QUOTE:END -->/   { skip = 0 }
+            !skip                  { print }
+          ' README.md > README.tmp && mv README.tmp README.md
+
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update daily quote"

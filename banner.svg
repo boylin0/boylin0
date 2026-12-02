@@ -1,0 +1,122 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#020a04"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#0dff5b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    <![CDATA[
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace; }
+    .rain { font-family: 'Courier New', monospace; font-size: 15px; fill: #0dff5b; opacity: 0; animation: fall linear infinite; }
+    @keyframes fall {
+      0%   { transform: translateY(-140px); opacity: 0; }
+      10%  { opacity: 0.22; }
+      90%  { opacity: 0.22; }
+      100% { transform: translateY(320px); opacity: 0; }
+    }
+
+    .prompt { fill: #39ff14; }
+    .cmd    { fill: #d7ffe0; }
+    .out    { fill: #0dff5b; }
+    .dim    { fill: #1f8f43; }
+    .hi     { fill: #2bd7ff; }
+
+    @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+    .l1 { animation: reveal .3s steps(2) .2s both; }
+    .l2 { animation: reveal .3s steps(2) .8s both; }
+    .l3 { animation: reveal .3s steps(2) 1.1s both; }
+    .l4 { animation: reveal .3s steps(2) 1.4s both; }
+    .l5 { animation: reveal .3s steps(2) 1.7s both; }
+    .l6 { animation: reveal .3s steps(2) 2.0s both; }
+    .l7 { animation: reveal .3s steps(2) 2.3s both; }
+    .l8 { animation: reveal .3s steps(2) 2.9s both; }
+
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { fill: #39ff14; animation: blink 1s steps(1) infinite; }
+
+    @keyframes scan { from { transform: translateY(-4px); } to { transform: translateY(304px); } }
+    .scanline { animation: scan 4s linear infinite; }
+
+    @keyframes flicker { 0%, 90%, 100% { opacity: 1; } 91% { opacity: .3; } 92% { opacity: 1; } 94% { opacity: .5; } 95% { opacity: 1; } }
+    @keyframes shiftA { 0%, 86%, 100% { transform: translate(0,0); opacity: 0; } 87% { transform: translate(4px,-1px); opacity: .6; } 90% { transform: translate(-2px,1px); opacity: .4; } 92% { opacity: 0; } }
+    @keyframes shiftB { 0%, 88%, 100% { transform: translate(0,0); opacity: 0; } 89% { transform: translate(-4px,1px); opacity: .6; } 91% { transform: translate(2px,-1px); opacity: .4; } 93% { opacity: 0; } }
+    .name  { fill: #39ff14; font-weight: 800; letter-spacing: 8px; animation: flicker 6s infinite; }
+    .gA    { fill: #ff2b4a; font-weight: 800; letter-spacing: 8px; animation: shiftA 6s infinite; }
+    .gB    { fill: #2bd7ff; font-weight: 800; letter-spacing: 8px; animation: shiftB 6s infinite; }
+    .tag   { fill: #0dff5b; opacity: .85; }
+    ]]>
+  </style>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <g>
+    <text class="rain" x="12" y="0" style="animation-duration:7.1s;animation-delay:-0.4s"><tspan x="12" dy="18">エ</tspan><tspan x="12" dy="18">ア</tspan><tspan x="12" dy="18">カ</tspan><tspan x="12" dy="18">7</tspan><tspan x="12" dy="18">0</tspan><tspan x="12" dy="18">1</tspan></text>
+    <text class="rain" x="46" y="0" style="animation-duration:6.1s;animation-delay:-0.3s"><tspan x="46" dy="18">x</tspan><tspan x="46" dy="18">0</tspan><tspan x="46" dy="18">0</tspan><tspan x="46" dy="18">イ</tspan><tspan x="46" dy="18">0</tspan><tspan x="46" dy="18">1</tspan></text>
+    <text class="rain" x="80" y="0" style="animation-duration:7.4s;animation-delay:-2.8s"><tspan x="80" dy="18">1</tspan><tspan x="80" dy="18">0</tspan><tspan x="80" dy="18">カ</tspan><tspan x="80" dy="18">0</tspan><tspan x="80" dy="18">x</tspan><tspan x="80" dy="18">1</tspan></text>
+    <text class="rain" x="114" y="0" style="animation-duration:7.4s;animation-delay:-0.2s"><tspan x="114" dy="18">x</tspan><tspan x="114" dy="18">0</tspan><tspan x="114" dy="18">x</tspan><tspan x="114" dy="18">x</tspan><tspan x="114" dy="18">カ</tspan><tspan x="114" dy="18">0</tspan></text>
+    <text class="rain" x="148" y="0" style="animation-duration:6.4s;animation-delay:-2.5s"><tspan x="148" dy="18">ア</tspan><tspan x="148" dy="18">ウ</tspan><tspan x="148" dy="18">カ</tspan><tspan x="148" dy="18">ア</tspan><tspan x="148" dy="18">0</tspan><tspan x="148" dy="18">1</tspan></text>
+    <text class="rain" x="182" y="0" style="animation-duration:5.5s;animation-delay:-0.4s"><tspan x="182" dy="18">7</tspan><tspan x="182" dy="18">ア</tspan><tspan x="182" dy="18">1</tspan><tspan x="182" dy="18">x</tspan><tspan x="182" dy="18">x</tspan><tspan x="182" dy="18">7</tspan></text>
+    <text class="rain" x="216" y="0" style="animation-duration:6.2s;animation-delay:-2.4s"><tspan x="216" dy="18">F</tspan><tspan x="216" dy="18">1</tspan><tspan x="216" dy="18">x</tspan><tspan x="216" dy="18">0</tspan><tspan x="216" dy="18">x</tspan><tspan x="216" dy="18">イ</tspan></text>
+    <text class="rain" x="250" y="0" style="animation-duration:5.6s;animation-delay:-0.8s"><tspan x="250" dy="18">エ</tspan><tspan x="250" dy="18">キ</tspan><tspan x="250" dy="18">x</tspan><tspan x="250" dy="18">キ</tspan><tspan x="250" dy="18">エ</tspan><tspan x="250" dy="18">ウ</tspan></text>
+    <text class="rain" x="284" y="0" style="animation-duration:7.2s;animation-delay:-3.3s"><tspan x="284" dy="18">イ</tspan><tspan x="284" dy="18">1</tspan><tspan x="284" dy="18">x</tspan><tspan x="284" dy="18">ウ</tspan><tspan x="284" dy="18">0</tspan><tspan x="284" dy="18">キ</tspan></text>
+    <text class="rain" x="318" y="0" style="animation-duration:5.4s;animation-delay:-1.5s"><tspan x="318" dy="18">ウ</tspan><tspan x="318" dy="18">x</tspan><tspan x="318" dy="18">1</tspan><tspan x="318" dy="18">1</tspan><tspan x="318" dy="18">0</tspan><tspan x="318" dy="18">カ</tspan></text>
+    <text class="rain" x="352" y="0" style="animation-duration:6.4s;animation-delay:-3.9s"><tspan x="352" dy="18">キ</tspan><tspan x="352" dy="18">カ</tspan><tspan x="352" dy="18">0</tspan><tspan x="352" dy="18">7</tspan><tspan x="352" dy="18">1</tspan><tspan x="352" dy="18">0</tspan></text>
+    <text class="rain" x="386" y="0" style="animation-duration:6.4s;animation-delay:-2.1s"><tspan x="386" dy="18">エ</tspan><tspan x="386" dy="18">エ</tspan><tspan x="386" dy="18">F</tspan><tspan x="386" dy="18">エ</tspan><tspan x="386" dy="18">x</tspan><tspan x="386" dy="18">キ</tspan></text>
+    <text class="rain" x="420" y="0" style="animation-duration:5.2s;animation-delay:-3.2s"><tspan x="420" dy="18">1</tspan><tspan x="420" dy="18">ウ</tspan><tspan x="420" dy="18">キ</tspan><tspan x="420" dy="18">F</tspan><tspan x="420" dy="18">7</tspan><tspan x="420" dy="18">1</tspan></text>
+    <text class="rain" x="454" y="0" style="animation-duration:6.0s;animation-delay:-3.0s"><tspan x="454" dy="18">7</tspan><tspan x="454" dy="18">x</tspan><tspan x="454" dy="18">7</tspan><tspan x="454" dy="18">キ</tspan><tspan x="454" dy="18">ウ</tspan><tspan x="454" dy="18">F</tspan></text>
+    <text class="rain" x="488" y="0" style="animation-duration:6.2s;animation-delay:-1.0s"><tspan x="488" dy="18">0</tspan><tspan x="488" dy="18">キ</tspan><tspan x="488" dy="18">エ</tspan><tspan x="488" dy="18">ア</tspan><tspan x="488" dy="18">x</tspan><tspan x="488" dy="18">1</tspan></text>
+    <text class="rain" x="522" y="0" style="animation-duration:7.3s;animation-delay:-2.2s"><tspan x="522" dy="18">ウ</tspan><tspan x="522" dy="18">ア</tspan><tspan x="522" dy="18">F</tspan><tspan x="522" dy="18">イ</tspan><tspan x="522" dy="18">カ</tspan><tspan x="522" dy="18">カ</tspan></text>
+    <text class="rain" x="556" y="0" style="animation-duration:7.0s;animation-delay:-3.9s"><tspan x="556" dy="18">ア</tspan><tspan x="556" dy="18">キ</tspan><tspan x="556" dy="18">カ</tspan><tspan x="556" dy="18">0</tspan><tspan x="556" dy="18">ウ</tspan><tspan x="556" dy="18">ア</tspan></text>
+    <text class="rain" x="590" y="0" style="animation-duration:7.4s;animation-delay:-0.7s"><tspan x="590" dy="18">ウ</tspan><tspan x="590" dy="18">F</tspan><tspan x="590" dy="18">カ</tspan><tspan x="590" dy="18">エ</tspan><tspan x="590" dy="18">7</tspan><tspan x="590" dy="18">カ</tspan></text>
+    <text class="rain" x="624" y="0" style="animation-duration:6.2s;animation-delay:-2.7s"><tspan x="624" dy="18">ア</tspan><tspan x="624" dy="18">ア</tspan><tspan x="624" dy="18">イ</tspan><tspan x="624" dy="18">7</tspan><tspan x="624" dy="18">イ</tspan><tspan x="624" dy="18">0</tspan></text>
+    <text class="rain" x="658" y="0" style="animation-duration:5.9s;animation-delay:-2.5s"><tspan x="658" dy="18">ウ</tspan><tspan x="658" dy="18">ウ</tspan><tspan x="658" dy="18">0</tspan><tspan x="658" dy="18">ア</tspan><tspan x="658" dy="18">カ</tspan><tspan x="658" dy="18">0</tspan></text>
+    <text class="rain" x="692" y="0" style="animation-duration:6.8s;animation-delay:-2.1s"><tspan x="692" dy="18">ア</tspan><tspan x="692" dy="18">F</tspan><tspan x="692" dy="18">0</tspan><tspan x="692" dy="18">x</tspan><tspan x="692" dy="18">7</tspan><tspan x="692" dy="18">7</tspan></text>
+    <text class="rain" x="1000" y="0" style="animation-duration:5.3s;animation-delay:-2.9s"><tspan x="1000" dy="18">7</tspan><tspan x="1000" dy="18">0</tspan><tspan x="1000" dy="18">カ</tspan><tspan x="1000" dy="18">カ</tspan><tspan x="1000" dy="18">カ</tspan><tspan x="1000" dy="18">カ</tspan></text>
+    <text class="rain" x="1034" y="0" style="animation-duration:5.3s;animation-delay:-2.7s"><tspan x="1034" dy="18">0</tspan><tspan x="1034" dy="18">イ</tspan><tspan x="1034" dy="18">1</tspan><tspan x="1034" dy="18">イ</tspan><tspan x="1034" dy="18">キ</tspan><tspan x="1034" dy="18">ア</tspan></text>
+    <text class="rain" x="1068" y="0" style="animation-duration:7.4s;animation-delay:-2.8s"><tspan x="1068" dy="18">1</tspan><tspan x="1068" dy="18">0</tspan><tspan x="1068" dy="18">x</tspan><tspan x="1068" dy="18">ア</tspan><tspan x="1068" dy="18">0</tspan><tspan x="1068" dy="18">1</tspan></text>
+    <text class="rain" x="1102" y="0" style="animation-duration:5.6s;animation-delay:-1.6s"><tspan x="1102" dy="18">1</tspan><tspan x="1102" dy="18">イ</tspan><tspan x="1102" dy="18">x</tspan><tspan x="1102" dy="18">カ</tspan><tspan x="1102" dy="18">ア</tspan><tspan x="1102" dy="18">7</tspan></text>
+    <text class="rain" x="1136" y="0" style="animation-duration:6.2s;animation-delay:-1.4s"><tspan x="1136" dy="18">エ</tspan><tspan x="1136" dy="18">キ</tspan><tspan x="1136" dy="18">1</tspan><tspan x="1136" dy="18">1</tspan><tspan x="1136" dy="18">キ</tspan><tspan x="1136" dy="18">キ</tspan></text>
+    <text class="rain" x="1170" y="0" style="animation-duration:6.2s;animation-delay:-3.1s"><tspan x="1170" dy="18">ア</tspan><tspan x="1170" dy="18">1</tspan><tspan x="1170" dy="18">F</tspan><tspan x="1170" dy="18">エ</tspan><tspan x="1170" dy="18">F</tspan><tspan x="1170" dy="18">ウ</tspan></text>
+  </g>
+
+  <rect class="scanline" width="1200" height="2" fill="#39ff14" opacity="0.12"/>
+
+  <!-- terminal window -->
+  <g transform="translate(40,22)">
+    <rect width="640" height="256" rx="8" fill="#000000" fill-opacity="0.85" stroke="#145c2b"/>
+    <rect width="640" height="30" rx="8" fill="#03140a"/>
+    <rect y="22" width="640" height="8" fill="#03140a"/>
+    <circle cx="18" cy="15" r="5" fill="#ff2b4a"/>
+    <circle cx="36" cy="15" r="5" fill="#1f8f43"/>
+    <circle cx="54" cy="15" r="5" fill="#39ff14"/>
+    <text class="mono dim" x="320" y="20" font-size="12" text-anchor="middle">boylin0@github: ~</text>
+
+    <g class="mono" font-size="16">
+      <text class="l1" x="18" y="62"><tspan class="prompt">boylin0@github:~$</tspan><tspan class="cmd"> cat profile.ts</tspan></text>
+      <text class="l2" x="18" y="90"><tspan class="hi">const</tspan><tspan class="out"> boylin0: </tspan><tspan class="hi">Developer</tspan><tspan class="out"> = {</tspan></text>
+      <text class="l3 out" x="38" y="114">skills:<tspan x="152">["Web", "Security", "DevSecOps",</tspan></text>
+      <text class="l4 out" x="162" y="138">"Infrastructure", ...],</text>
+      <text class="l5 out" x="38" y="162">interests:<tspan x="152">new </tspan><tspan class="hi">Set</tspan><tspan>&lt;string&gt;(),</tspan><tspan class="dim"> // keeps growing</tspan></text>
+      <text class="l6 out" x="38" y="186">curiosity:<tspan x="152" class="hi">Infinity</tspan><tspan>,</tspan></text>
+      <text class="l7 out" x="18" y="210">};</text>
+      <text class="l8" x="18" y="238"><tspan class="prompt">boylin0@github:~$</tspan></text>
+      <rect class="cursor l8" x="190" y="224" width="10" height="18"/>
+    </g>
+  </g>
+
+  <!-- name -->
+  <g class="mono" text-anchor="middle">
+    <text class="gA"   x="940" y="140" font-size="72">boylin0</text>
+    <text class="gB"   x="940" y="140" font-size="72">boylin0</text>
+    <text class="name" x="940" y="140" font-size="72">boylin0</text>
+    <text class="tag" x="940" y="190" font-size="16">&gt; Web / Security / DevSecOps / Infra / ...</text>
+    <text class="tag" x="940" y="216" font-size="16">&gt; uptime: since the heyday of Flash</text>
+  </g>
+</svg>

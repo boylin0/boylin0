@@ -1,0 +1,6 @@
+"In the beginner's mind there are many possibilities, but in the expert's there are few." - Shunryu Suzuki
+"Programs must be written for people to read, and only incidentally for machines to execute." - Harold Abelson
+"Simplicity is prerequisite for reliability." - Edsger W. Dijkstra
+"Make it work, make it right, make it fast." - Kent Beck
+"Talk is cheap. Show me the code." - Linus Torvalds
+"Premature optimization is the root of all evil." - Donald Knuth
